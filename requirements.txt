@@ -1,0 +1,15 @@
+# Backend and runtime inference dependencies for PRISM.
+# Headless OpenCV is suitable for Linux servers (Render/Railway/Docker).
+torch>=2.0.0
+torchvision>=0.15.0
+fastapi>=0.100.0
+uvicorn>=0.20.0
+reportlab>=4.0.0
+Pillow>=10.0.0
+opencv-python-headless>=4.8.0
+pydantic>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+python-multipart>=0.0.6
+httpx>=0.27,<1
